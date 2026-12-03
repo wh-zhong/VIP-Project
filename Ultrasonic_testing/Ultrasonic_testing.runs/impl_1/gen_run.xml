@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1794515191">
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796328309">
   <File Type="PA-TCL" Name="ultrasonic.tcl"/>
   <File Type="REPORTS-TCL" Name="ultrasonic_reports.tcl"/>
   <File Type="INIT-TIMING" Name="ultrasonic_timing_summary_init.rpt"/>
@@ -157,9 +157,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026">
-      <Desc>Default settings for Implementation.</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
     <Step Id="init_design"/>
     <Step Id="opt_design"/>
     <Step Id="power_opt_design"/>
