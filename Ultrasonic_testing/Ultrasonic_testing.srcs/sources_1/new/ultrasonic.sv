@@ -97,5 +97,5 @@ module ultrasonic #(
         end
     end
     
-    assign led = (dist_cm < 16'd50);
+    assign led = (dist_cm < 16'd25);
 endmodule

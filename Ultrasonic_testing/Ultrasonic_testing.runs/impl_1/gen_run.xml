@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796328309">
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796328814">
   <File Type="PA-TCL" Name="ultrasonic.tcl"/>
   <File Type="REPORTS-TCL" Name="ultrasonic_reports.tcl"/>
   <File Type="INIT-TIMING" Name="ultrasonic_timing_summary_init.rpt"/>

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec  3 15:25:38 2026
+# Process ID         : 32820
+# Current directory  : C:/Users/mrman/Documents/Github/VIP-Project/firing_servo_test/firing_servo_test.runs/impl_1
+# Command line       : vivado.exe -log firing_servo.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source firing_servo.tcl -notrace
+# Log file           : C:/Users/mrman/Documents/Github/VIP-Project/firing_servo_test/firing_servo_test.runs/impl_1/firing_servo.vdi
+# Journal file       : C:/Users/mrman/Documents/Github/VIP-Project/firing_servo_test/firing_servo_test.runs/impl_1\vivado.jou
+# Running On         : WilliamsLaptop
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 5 325
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 16787 MB
+# Swap memory        : 20401 MB
+# Total Virtual      : 37188 MB
+# Available Virtual  : 10266 MB
+#-----------------------------------------------------------
+source firing_servo.tcl -notrace

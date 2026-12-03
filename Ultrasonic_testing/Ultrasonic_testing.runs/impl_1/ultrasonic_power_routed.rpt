@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date             : Thu Dec  3 15:06:07 2026
+| Date             : Thu Dec  3 15:14:45 2026
 | Host             : WilliamsLaptop running 64-bit major release  (build 9200)
 | Command          : report_power -file ultrasonic_power_routed.rpt -pb ultrasonic_power_summary_routed.pb -rpx ultrasonic_power_routed.rpx
 | Design           : ultrasonic
@@ -53,12 +53,12 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |    <0.001 |        3 |       --- |             --- |
-| Slice Logic    |    <0.001 |      171 |       --- |             --- |
-|   LUT as Logic |    <0.001 |       69 |     32600 |            0.21 |
+| Slice Logic    |    <0.001 |      173 |       --- |             --- |
+|   LUT as Logic |    <0.001 |       70 |     32600 |            0.21 |
 |   CARRY4       |    <0.001 |       13 |      8150 |            0.16 |
-|   Register     |    <0.001 |       74 |     65200 |            0.11 |
+|   Register     |    <0.001 |       75 |     65200 |            0.12 |
 |   Others       |     0.000 |        2 |       --- |             --- |
-| Signals        |    <0.001 |      164 |       --- |             --- |
+| Signals        |    <0.001 |      165 |       --- |             --- |
 | I/O            |    <0.001 |        6 |       210 |            2.86 |
 | Static Power   |     0.072 |          |           |                 |
 | Total          |     0.073 |          |           |                 |

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1796329531">
+  <File Type="PLACE-CTRL" Name="firing_servo_control_sets_placed.rpt"/>
+  <File Type="PA-TCL" Name="firing_servo.tcl"/>
+  <File Type="PLACE-SIMILARITY" Name="firing_servo_incremental_reuse_placed.rpt"/>
+  <File Type="REPORTS-TCL" Name="firing_servo_reports.tcl"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="firing_servo_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="firing_servo_timing_summary_init.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="firing_servo_timing_summary_routed.pb"/>
+  <File Type="OPT-UTIL-PB" Name="firing_servo_utilization_opted.pb"/>
+  <File Type="OPT-DCP" Name="firing_servo_opt.dcp"/>
+  <File Type="OPT-DRC" Name="firing_servo_drc_opted.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="firing_servo_routed_bb.dcp"/>
+  <File Type="OPT-UTIL" Name="firing_servo_utilization_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="firing_servo.hwdef"/>
+  <File Type="OPT-TIMING" Name="firing_servo_timing_summary_opted.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="firing_servo_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="firing_servo_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="firing_servo_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="firing_servo_drc_pwropted.rpt"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="firing_servo.nts"/>
+  <File Type="PWROPT-TIMING" Name="firing_servo_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="firing_servo_placed.dcp"/>
+  <File Type="PLACE-IO" Name="firing_servo_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="firing_servo_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="firing_servo_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="firing_servo_utilization_placed.pb"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="firing_servo_incremental_reuse_pre_placed.rpt"/>
+  <File Type="NOC_SOLUTION_FILE" Name="firing_servo.ncr"/>
+  <File Type="PLACE-TIMING" Name="firing_servo_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="firing_servo_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="firing_servo_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="firing_servo_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="firing_servo_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="firing_servo_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="firing_servo_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="firing_servo_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-UTIL" Name="firing_servo_utilization_routed.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="firing_servo_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="firing_servo_routed.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="firing_servo_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="firing_servo_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="firing_servo_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="firing_servo_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="firing_servo_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="firing_servo_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="firing_servo_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="firing_servo_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="firing_servo_power_routed.rpt"/>
+  <File Type="ROUTE-RQS-PB" Name="firing_servo_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="firing_servo_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="firing_servo_route_status.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="firing_servo_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="firing_servo_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="firing_servo_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="firing_servo_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="firing_servo_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="firing_servo_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="firing_servo_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="firing_servo_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="firing_servo_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="firing_servo_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="firing_servo_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="firing_servo_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="firing_servo_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="firing_servo_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="firing_servo.bit"/>
+  <File Type="BG-XML" Name="firing_servo.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-BIN" Name="firing_servo.bin"/>
+  <File Type="BITSTR-MSK" Name="firing_servo.msk"/>
+  <File Type="BITSTR-RBT" Name="firing_servo.rbt"/>
+  <File Type="BITSTR-NKY" Name="firing_servo.nky"/>
+  <File Type="BITSTR-BMM" Name="firing_servo_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="firing_servo.mmi"/>
+  <File Type="PDI-FILE" Name="firing_servo.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="firing_servo_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="firing_servo_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="firing_servo.rcfi"/>
+  <File Type="CFI_FILE" Name="firing_servo.cfi"/>
+  <File Type="RNPI_FILE" Name="firing_servo.rnpi"/>
+  <File Type="RCDO-FILE" Name="firing_servo.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="firing_servo_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="firing_servo_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="firing_servo_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="firing_servo_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="firing_servo_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="firing_servo_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="firing_servo_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="firing_servo_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="firing_servo_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="firing_servo_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="firing_servo_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="firing_servo_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="firing_servo_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="firing_servo_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="firing_servo_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="firing_servo.npi"/>
+  <File Type="RBD_FILE" Name="firing_servo.rbd"/>
+  <File Type="MMI-FILE" Name="firing_servo.mmi"/>
+  <File Type="BIF-FILE" Name="firing_servo.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="firing_servo_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="firing_servo_pld.bif"/>
+  <File Type="LTX-FILE" Name="firing_servo.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="firing_servo_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="firing_servo_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="firing_servo.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="firing_servo.sysdef"/>
+  <File Type="BG-BGN" Name="firing_servo.bgn"/>
+  <File Type="BG-DRC" Name="firing_servo.drc"/>
+  <File Type="RDI-RDI" Name="firing_servo.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="firing_servo_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="firing_servo_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/firing_servo.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="firing_servo"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/firing_servo.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>
