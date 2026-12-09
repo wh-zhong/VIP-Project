@@ -26,7 +26,8 @@ module state_controller(
     input logic btn, // Will be used to activate sequencing
     input logic target_found, // Will be inputted to by the Ultrasonic Interpreter
     output logic seek_enable, // Will be sent to the SEEKING module to begin its processing
-    output logic engage_enable // Will be sent to ENGAGE MODULE
+    output logic engage_enable, // Will be sent to ENGAGE MODULE
+    output logic led
     );
     
     typedef enum logic{ // These States Relate to what Module will be active
@@ -57,8 +58,8 @@ module state_controller(
       end
        
     // This is where our current state is really stored     
-    always_ff @(posedge clk or negedge n_rst) begin
-        if (!n_rst) begin // If reset is called, reset all values to default state
+    always_ff @(posedge clk or posedge n_rst) begin
+        if (n_rst) begin // If reset is called, reset all values to default state
             current_state <= SEEKING; // It's state is in seeking, but is only acted upon when started equals 1'b1
             started  <= 1'b0;
         end else begin 
@@ -70,6 +71,8 @@ module state_controller(
     end
     
     always_comb begin: state_action_logic 
+        led <= started;
+    
         seek_enable = 1'b0;
         engage_enable = 1'b0;
         // State Enacting Logic

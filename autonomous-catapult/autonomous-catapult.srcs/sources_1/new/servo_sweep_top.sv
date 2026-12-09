@@ -21,7 +21,7 @@
 
 module servo_sweep_top #(
     parameter                CLK_HZ        = 100_000_000,
-    parameter         [17:0] MIN_CYCLES    = 18'd100_000,   // 1.0 ms
+    parameter         [17:0] MIN_CYCLES    = 18'd150_000,   // 1.5 ms
     parameter         [17:0] MAX_CYCLES    = 18'd200_000,   // 2.0 ms
     parameter         [17:0] START_CYCLES  = 18'd150_000,   // 1.5 ms, center
     parameter         [17:0] STEP          = 18'd1500        // about 1 degree per frame
